@@ -6,7 +6,9 @@ Conozco varias cosas relacionadas al mundo de la programación, he trabajado en 
 * **Arduino**
 * **Atmel studio**
 
-Se que para empezar un código se necesita acceder a una librería que contenga las variables para el desarrollo del mismo. Por ejemplo en C++ una librería básica es `#include<iostream>`. El hola mundo es el programa básico para empezar a programar.![](https://github.com/drgranda4/fp-electronica-182/blob/master/2018-10-03.png?raw=true). Luego de compilar se muestra el resultado en pantalla.
+Se que para empezar un código se necesita acceder a una librería que contenga las variables para el desarrollo del mismo. Por ejemplo en C++ una librería básica es `#include<iostream>`. El hola mundo es el programa básico para empezar a programar.![](https://github.com/drgranda4/fp-electronica-182/blob/master/2018-10-03.png?raw=true) Luego de compilar se muestra el resultado en pantalla.
+
+![](https://github.com/drgranda4/fp-electronica-182/blob/master/2018-10-03%20(1).png?raw=true)
 
 Las librerías y variables varían dependiendo del programa.
 
